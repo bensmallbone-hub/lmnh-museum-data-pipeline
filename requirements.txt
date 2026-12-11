@@ -1,0 +1,9 @@
+boto3
+pandas
+psycopg2-binary
+python-dotenv
+confluent-kafka
+pytest
+altair
+vl-convert-python
+jupyter

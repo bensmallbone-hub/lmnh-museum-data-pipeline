@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.pem
+*.log
+*.pid
+*.twb
+*.twbx
+terraform.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+data/
+rejected_rows.csv
